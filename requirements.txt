@@ -1,0 +1,19 @@
+logging
+pydantic
+langchain
+langchainhub
+openai
+tiktoken
+configparser
+sentence-transformers
+
+# service
+uvicorn
+fastapi
+
+# database
+chromadb
+
+# web scraping
+beautifulsoup4
+requests

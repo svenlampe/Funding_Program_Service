@@ -1,0 +1,6 @@
+[llm]
+api_key = <api key here>
+base_url = https://chat-ai.academiccloud.de/v1
+[sql]
+user = <user name here>
+password = <password here>
